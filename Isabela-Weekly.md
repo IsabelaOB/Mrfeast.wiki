@@ -1,12 +1,11 @@
 Semana 1:
-
-
 (Isabela)
 ¿Qué hice la semana pasada?
 Ya que fue la primera semana, no realicé ninguna actividad, mas que pensar cual seria nuestro proyecto
 
 ¿Qué vas a hacer esta semana?
 Quiero saber el orden en el que debo empezar a organizar la información para tener una base
+
 ¿Hay algún obstáculo en el camino?)
 Que no tengo ni la mas mÍnima idea de como hacer lo que pensamos y no cuento con el conocimiento necesario
 
