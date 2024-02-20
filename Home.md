@@ -1,13 +1,5 @@
 Semana 1:
-(Camilo)
-¿Qué hice la semana pasada?
-¿Qué vas a hacer esta semana?
-¿Hay algún obstáculo en el camino?)
 
-(Valeria)
-¿Qué hice la semana pasada?
-¿Qué vas a hacer esta semana?
-¿Hay algún obstáculo en el camino?)
 
 (Isabela)
 ¿Qué hice la semana pasada?
@@ -19,16 +11,6 @@ Quiero saber el orden en el que debo empezar a organizar la información para te
 Que no tengo ni la mas mÍnima idea de como hacer lo que pensamos y no cuento con el conocimiento necesario
 
 SEMANA 2
-(Camilo)
-¿Qué hice la semana pasada?
-¿Qué vas a hacer esta semana?
-¿Hay algún obstáculo en el camino?)
-
-(Valeria)
-¿Qué hice la semana pasada?
-¿Qué vas a hacer esta semana?
-¿Hay algún obstáculo en el camino?)
-
 (Isabela)
 ¿Qué hice la semana pasada?
 pensé(en grupo) sobre como sería el diseño de nuestra aplicación web, su estructura y definir como queremos que funcione y
@@ -41,16 +23,6 @@ Quiero pensar en cosas que hay que descartar, cosas que no son útiles o necesar
 Hasta ahora solo veo que no funcionan ciertas cosas en mi proyecto de django 
 
 Semana 3:
-(Camilo)
-¿Qué hice la semana pasada?
-¿Qué vas a hacer esta semana?
-¿Hay algún obstáculo en el camino?)
-
-(Valeria)
-¿Qué hice la semana pasada?
-¿Qué vas a hacer esta semana?
-¿Hay algún obstáculo en el camino?)
-
 (Isabela)
 ¿Qué hice la semana pasada?
 la semana pasada me centré en realizar el código base que vamos a tener obviamente usando Django, ya guarda datos y tiene formulario de edad, enfermedades y alergias.
