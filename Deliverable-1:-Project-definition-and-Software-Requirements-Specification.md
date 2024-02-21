@@ -1,6 +1,6 @@
 # 1. Introduction 
 
-## 1.1 Purpose 
+## 1.1. Purpose 
 
 We have designed this page with one main objective: to empower people to live healthier lives through personalized menus that not only meet nutritional needs but also satisfy their taste preferences. Our vision is to make the journey towards a healthy lifestyle enjoyable, taking into account what people love and what they would prefer to avoid in their meals. 
 
