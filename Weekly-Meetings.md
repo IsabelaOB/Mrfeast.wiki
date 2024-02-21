@@ -1,4 +1,4 @@
-# Senama 1: 
+# Semana 1: 
 ##Isabela
 ¿Qué hice la semana pasada? 
 Ya que fue la primera semana, no realicé ninguna actividad, mas que pensar cual seria nuestro proyecto
