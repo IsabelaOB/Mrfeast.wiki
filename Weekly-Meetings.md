@@ -1,0 +1,66 @@
+# Senama 1: 
+###Isabela
+¿Qué hice la semana pasada? 
+Ya que fue la primera semana, no realicé ninguna actividad, mas que pensar cual seria nuestro proyecto
+¿Qué vas a hacer esta semana? 
+Quiero saber el orden en el que debo empezar a organizar la información para tener una base.
+¿Hay algún obstáculo en el camino?
+Que no tengo ni la mas mínima idea de como hacer lo que pensamos y no cuento con el conocimiento necesario
+###Camilo
+¿Qué hice la semana pasada?
+Siendo la primera semana, no hicimos gran cosa. Igual utilicé el tiempo para estudiar cómo hacer uso de Git, debido a que no tengo mucha experiencia haciendo uso de este tipo de programas de manejo de versiones.
+¿Qué vas a hacer esta semana? 
+Conversar con mi equipo para terminar de concretar qué será nuestro proyecto y a qué estamos apuntando.
+¿Hay algún obstáculo en el camino?
+Es la primera vez que uso Django para un proyecto, por lo que aprender cómo funciona y cómo ir asociando conceptos puede ser dificultoso.
+###Valeria
+¿Qué hice la semana pasada? 
+Esta semana fue principalmente dedicada a desarrollar la idea del proyecto y de platicar entre los integrantes las distintas ideas que deseábamos llevar a cabo en el. 
+¿Qué vas a hacer la siguiente semana? 
+Trataremos empezar a darle forma al proyecto pensando en lo que será necesario para llevarlo a cabo desde lo más básico 
+¿Hay algún obstáculo en el camino? 
+Al tener que implementar la inteligencia artificial se hace difícil pensar en alguna idea probable, puesto que no sabría como hacerlo.
+
+#Semana 2: 
+###Isabela 
+¿Qué hice la semana pasada? 
+Pensé(en grupo) sobre como sería el diseño de nuestra aplicación web, su estructura y definir como queremos que funcione y se vea esta y también en cuales serían los requisitos funcionales que por ahora tendría la app.
+¿Qué vas a hacer esta semana? 
+Quiero pensar en cosas que hay que descartar, cosas que no son útiles o necesarias para el verdadero propósito de la app.
+¿Hay algún obstáculo en el camino? 
+Hasta ahora solo veo que no funcionan ciertas cosas en mi proyecto de django.
+###Camilo
+¿Qué hice la semana pasada?
+Básicamente, aprender conceptos de Django. Realicé una página sencilla, eso ayudará para aplicar en nuestro proyecto. Ya tengo una idea mejor en mi cabeza de cómo sería la aplicación que deseamos desarrollar.
+¿Qué vas a hacer esta semana?
+Ya que se tiene mejor planteado lo que queremos lograr con el proyecto, se han brindado ideas de qué funcionalidades debe tener el proyecto para cumplir el mínimo viable.
+¿Hay algún obstáculo en el camino?
+Como equipo, siento que aún podemos mejorar un poco más nuestra comunicación para saber en qué podemos apoyarnos. También nos continúan faltando conocimientos de cómo hacer uso de Django, lo cual debemos de reforzar.
+###Valeria
+¿Qué hice la semana pasada? Establecimos por primera vez los que vendrían siendo las bases del proyecto, los requisitos funcionales. Le dimos forma a los requisitos pensando en cual serían las funcionalidades básicas que debería tener nuestro proyecto para cumplir el objetivo propuesto. También, amplié mi conocimiento en Django para poder iniciar con la implementación.
+¿Qué vas a hacer la siguiente semana? 
+Durante esta semana trabajaré en segur dándole forma a todos los requisitos que harán parte del proyecto, utilizando la estructura correcta y reconociendo los distintos niveles de importancia. 
+¿Hay algún obstáculo en el camino? De momento no se presenta nada grave, solo tratar de pensar en todas las funcionalidades para cumplir con el objetivo.
+
+#Semana 3: 
+###Isabela 
+¿Qué hice la semana pasada? 
+La semana pasada me centré en realizar el código base que vamos a tener obviamente usando Django, ya guarda datos y tiene formulario de edad, enfermedades y alergias.
+¿Qué vas a hacer esta semana? 
+Esta semana planeo hacer que la información del formulario se guarde en la base de datos para poder empezar a hacer la personalización del menú, aunque considero que eso ya está avanzado por necesitamos OpenAI.
+¿Hay algún obstáculo en el camino?) 
+Que mis datos del formulario aun no se guardan , pero estamos trabajando en ello
+###Camilo
+¿Qué hice la semana pasada?
+Empezamos el desarrollo de la primera entrega, respondiendo al documento e investigando conceptos necesarios para la entrega.
+¿Qué vas a hacer esta semana?
+He estado preparándome un poco para la justificación que se dará en clase. En general no suelo ser muy bueno exponiendo, así que vale la pena repasar un poco lo que tenemos hasta ahora.
+¿Hay algún obstáculo en el camino?
+La semana en general fue pesada, no pude dedicar demasiado tiempo a lo que desearía, por lo que tal vez no estuve tan pendiente al desarrollo del proyecto y no respondí tanto a mi equipo como habría deseado.
+###Valeria
+¿Qué hice la semana pasada? 
+Empezamos a trabajar en la primera entrega del proyecto. Realizando los puntos correspondientes. 
+¿Qué vas a hacer la siguiente semana? 
+Trabajar en algunos errores y problemas que se han presentado e el código para adelantar funcionalidades. 
+¿Hay algún obstáculo en el camino? 
+Fue una semana cargada de entregas y situaciones, por tanto, estaba contra el tiempo en múltiples entregas lo cual siento que no me permitió alcanzar el máximo desempeño. Hubo poca comunicación con algunos miembros del grupo.
