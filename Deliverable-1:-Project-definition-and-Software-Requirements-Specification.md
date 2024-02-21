@@ -441,3 +441,269 @@ Action of generating a new personalized menu, adjusted to the user's current pre
 Nutritional value: 
 
 Information about the nutritional composition of foods on the menu, including calories, proteins, fats, carbohydrates, vitamins and minerals. 
+
+References 
+
+ 
+
+1. Sample input/output formats: 
+
+a) Entry Format: 
+
+Allergies: Drop-down list with options such as "gluten-free", "dairy-free", etc. 
+
+Food preferences: Selection of categories such as "vegetarian", "vegan", etc. 
+
+Age: Numeric entry field. 
+
+Height: Numeric entry field. 
+
+Weight: Numeric entry field. 
+
+b) Output Format: 
+
+Personalized menu presented in a visual interface, showing suggested dishes and their details. 
+
+ 
+
+2. Supporting or background information: 
+
+Industry Context: 
+
+Data on current trends in healthy eating. 
+
+Statistics on the increase in people with dietary restrictions. 
+
+Actual problems: 
+
+Difficulty finding menu options tailored to specific needs. 
+
+Lack of customization in food delivery options. 
+
+ 
+
+3. Description of the problems to be solved by the software: 
+
+Problems to Address: 
+
+Limited selection of menus for people with allergies. 
+
+Challenges in customizing menus based on dietary preferences and restrictions. 
+
+Need to improve the overall food selection experience. 
+
+ 
+
+Proposed Solutions: 
+
+Generation of personalized menus based on the user's preferences and needs. 
+
+Improving accessibility and diversity of food options. 
+
+ 
+
+4. Special packaging instructions for code and media: 
+
+Security Requirements: 
+
+  
+
+Code must be packaged in accordance with industry standard security practices. 
+
+Specific guidelines must be followed to ensure the protection of user data. 
+
+Export and Initial Load: 
+
+  
+
+Detailed instructions on how to export and import data related to custom menus. 
+
+Specific procedures to initially load the database with essential information. 
+
+# 3. Specific requirements 
+
+## 3.1. External interfaces 
+
+ 
+
+Account and data creation Interface 
+
+Its purpose is to let the user create their own user to login in the system. 
+
+The source is the user, receiving all the information they need to create an account. 
+
+A typical account usually has 3 different key parts: username, password and email. 
+ 
+The username wouldn’t have accuracy, but we need to ensure that an username is around 6 to 20 characters for the range, and for the tolerance the user would not be able to enter any special characters. 
+The password, similar to the username, would not have any accuracy, but should have some rules like having a mix of uppercase and lowercase letters, numbers and special characters for the range. For the tolerance, it’d need to meet the requirements in the range. 
+ 
+The email address needs to have a correct structure (user@example.com) as well as be a real email address, validated by the system. 
+
+There’s no unit of measurement. 
+
+2 seconds or less would be ideal. 
+
+It’s necessary to access some of the other interfaces. 
+
+Single column layout 
+
+Standard Window 
+
+All the data would be represented as text. 
+
+Form based format 
+
+There could be two different end messages: one where the user inputs all the correct information, following the requirements of the account creation system which could be something like “Account created successfully” and another one where the user doesn’t follow the requirements, which could be “Check the information provided” or “This email is already used” 
+
+ 
+
+OpenAI API 
+
+Its purpose is to receive to connect the website to OpenAI and let the user enter information and receive a response to his query. 
+
+The source would be web app itself and destination being ChatGPT. 
+
+There is a range from 1 to 4096 characters, which is what ChatGPT can receive as a query. 
+There would be no tolerance or accuracy. 
+
+There’s no unit of measurement. 
+
+2 seconds or less would be ideal. 
+
+If the user has created an account, it can consider their previous data when taking the query. 
+
+Single column layout 
+
+Standard Window 
+
+All the data would be represented as text. 
+
+Form based format. 
+
+There would be an end message where the API gives the user the response they want, considering their initial query. 
+
+ 
+
+ 
+
+## 3.2. Functions 
+
+FR01: The system shall provide the user with the ability to register. 
+
+FR02: The system shall provide the user with the ability to login. 
+
+FR03: The system must be able to store the information from the user. 
+
+FR04: The system must be able to generate a menu. 
+
+FR05: The system should be able to regenerate the menu if requested by the user. 
+
+FR06: The system shall be able to generate a personalized profile with the information provided by the user. 
+
+FR07: The web app should be able to display dietary recommendations. 
+
+FR08: Users should be able to modify their profile. 
+
+FR09: The system shall be able to generate a daily menu by def. 
+
+FR10: The system should be able to show the nutritional values for the menu. 
+
+FR11: The system shall be able redirect the user upon selecting a specific title or link. 
+
+FR12: The web app should be able to display a menu along with its respective ingredients. 
+
+FR13: The system shall be able to allow the user to create a situation for a desired menu. 
+
+FR14: The system shall be able to allow the user to delete a situation. 
+
+FR15: The system shall be able to allow the user to modify a situation. 
+
+FR16: The system should be able to allow users to request another option for the daily menu. 
+
+FR17: The user could be able to rate a menu. 
+
+FR18: The system could be able to allow users to mark a menu/item as their favorite. 
+
+FR19: The system should be able to establish the most suitable time for the meals.  
+
+FR20: The user shall be able to delete its profile. 
+
+ 
+
+## 3.3. Usability requirements 
+
+ 
+
+UR01: The system should accurately filter menu items based on user preferences, ensuring that recommended items align with their dietary restrictions. 
+
+UR02: The system shall generate menu recommendations within five seconds of receiving user input. 
+
+UR03: The system shall provide visually appealing and intuitive interfaces, contributing to a positive user experience. 
+
+UR04: The system could be accessible on various devices, including desktops, tablets, and smartphones, to accommodate users in different contexts of use. 
+
+UR05: Users should be able to navigate through menu options swiftly, with minimal load time between pages. 
+
+## 3.4. Performance requirements 
+
+PR01: The system should accommodate at least 20 simultaneous users accessing menu recommendations and interacting with the application. 
+
+PR02: Menu generation algorithms should be able to process and recommend menu items based on complex user profiles within 5 seconds. 
+
+PR03: The system should handle a database of at least 1000 menu items, each with detailed information including ingredients, nutritional data, and user feedback. 
+
+PR04: The system should support a minimum of 100 transactions per second during peak usage hours, including user interactions, menu searches, and database queries. 
+
+PR05: Users could be able to provide feedback or ratings on menu items with a response time of less than 2 seconds. 
+
+ 
+
+## 3.5. Logical database requirements 
+
+DBR01: User profiles will include data such as allergies, dietary preferences, and other relevant details.  
+
+DBR02: Users should be able to access and update their profiles as needed. 
+
+DBR03: User profiles should be retained for as long as the user remains active or until they request deletion. 
+
+DBR04: Menu items will include names, ingredients, nutritional information, tags, and categories. 
+
+DBR05: Menu items will be accessed frequently, especially during menu generation and browsing. 
+
+ 
+
+## 3.6. Design constraints 
+
+ 
+
+For this project, we are limited to use Django framework for web applications,  which is a new challenge for us because of our limited experience with it. We also need to incorporate some kind of artificial intelligence feeature, using the OpenAI API, which is a good first look to how an AI works. 
+
+Both requirements are proposed by the teachers in charge of this subject. 
+
+# 4. Video 
+
+Content of the video:  
+
+ Name of project or team.  
+
+Problem / opportunity / need.  
+
+Team members.  
+
+Top 12 functional requirements (prioritization activity must be done first). 
+
+Link: https://youtu.be/G6rJ_B0E0Xw 
+
+
+
+# 5. Project management 
+
+20 requirements : In the wiki( https://github.com/IsabelaOB/Mrfeast)  
+
+Weekly meetings:(each student): In the wiki  
+
+Retrospective: Canva Link 
+
+ 
+
+https://www.canva.com/design/DAFxYYgTOzE/uIpgDYEL4bZJTCI0VtQ-tA/view?utm_content=DAFxYYgTOzE&utm_campaign=designshare&utm_medium=link&utm_source=editor 
