@@ -1,15 +1,39 @@
-1.Users must be able to create accounts with basic information, such as name and password.2.
-2.Each user must have a personalized profile where they can add details such as age, dietary restrictions, and dietary preferences.
-3.Users should be able to search for recipes based on their preferences, dietary needs, and time available.
-4.The system  should be filtering options for allergies and food restrictions.
-5.The system must provide detailed information about the nutritional value of each recipe.
-6.There should be a feedback and rating system for shared recipes.
-7.Administrators must be able to update and add new recipes and educational content on a regular basis.
-8.The web app should be able to show dietary recommendations
-9.The system must save the registration information
-10.The system must be able to deliver a menu
-11.The system should allow regenerating a menu
-12.The system must be able to generate a personalized profile
-13.The user should be able to modify their profile
-14.The system must give you the menu with a nutritional value
-15.the app web must enter a menu with their respective ingredients
+FR01: The system shall provide the user with the ability to register.
+
+FR02: The system shall provide the user with the ability to login.
+
+FR03: The system must be able to store the information from the user.
+
+FR04: The system must be able to generate a menu.
+
+FR05: The system should be able to regenerate the menu if requested by the user.
+
+FR06: The system shall be able to generate a personalized profile with the information provided by the user.
+
+FR07: The web app should be able to display dietary recommendations.
+
+FR08: Users should be able to modify their profile.
+
+FR09: The system shall be able to generate a daily menu by def.
+
+FR10: The system should be able to show the nutritional values for the menu.
+
+FR11: The system shall be able redirect the user upon selecting a specific title or link.
+
+FR12: The web app should be able to display a menu along with its respective ingredients.
+
+FR13: The system shall be able to allow the user to create a situation for a desired menu.
+
+FR14: The system shall be able to allow the user to delete a situation.
+
+FR15: The system shall be able to allow the user to modify a situation.
+
+FR16: The system should be able to allow users to request another option for the daily menu.
+
+FR17: The user could be able to rate a menu.
+
+FR18: The system could be able to allow users to mark a menu/item as their favorite.
+
+FR19: The system should be able to establish the most suitable time for the meals.
+
+FR20: The user shall be able to delete its profile.
