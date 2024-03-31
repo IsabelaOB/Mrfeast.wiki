@@ -65,3 +65,6 @@ Empezamos a trabajar en la primera entrega del proyecto. Realizando los puntos c
 Trabajar en algunos errores y problemas que se han presentado e el código para adelantar funcionalidades. 
 ¿Hay algún obstáculo en el camino? 
 Fue una semana cargada de entregas y situaciones, por tanto, estaba contra el tiempo en múltiples entregas lo cual siento que no me permitió alcanzar el máximo desempeño. Hubo poca comunicación con algunos miembros del grupo.
+
+# Semana 4:
+## Isabela
