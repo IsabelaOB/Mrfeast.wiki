@@ -68,3 +68,42 @@ Fue una semana cargada de entregas y situaciones, por tanto, estaba contra el ti
 
 # Semana 4:
 ## Isabela
+¿Qué hice la semana pasada? 
+La semana anterior a esa estábamos preparando bien lo que era la presentación del proyecto por ende nos enfocamos más en eso esa semana.
+¿Qué vas a hacer esta semana? 
+Está semana me dedicaré a pensar en la estructura próxima que quiero que tenga la próxima presentación.
+¿Hay algún obstáculo en el camino? 
+Por ahora el único obstáculo es el tiempo.
+
+## Camilo
+## Valeria
+
+# Semana 5:
+## Isabela
+¿Qué hice la semana pasada? 
+La semana anterior pensé en la estructura que podría tener próximamente la app web.
+¿Qué vas a hacer esta semana? 
+Está semana me dedicaré a tratar de ejecutarlo.
+¿Hay algún obstáculo en el camino? 
+El único obstáculo es que aun no entiendo como conectar la IA.
+
+## Camilo
+## Valeria
+
+# Semana 6:
+## Isabela
+¿Qué hice la semana pasada? 
+La semana anterior estuve realizando la página principal, ya que antes te llevaba directamente al inicio de sesión.
+¿Qué vas a hacer esta semana? 
+Esta semana solo podré dedicarme a temas de front, (ahora mismo estoy en eso).
+¿Hay algún obstáculo en el camino? 
+El tiempo y aún la conexión de la IA
+
+## Camilo
+## Valeria
+
+# Semana 7: 
+## Isabela 
+¿Qué hice la semana pasada? 
+
+
