@@ -105,5 +105,26 @@ El tiempo y aún la conexión de la IA
 # Semana 7: 
 ## Isabela 
 ¿Qué hice la semana pasada? 
+Me dediqué al front y a un problema que se me generó al un redireccionamiento de página, un error en las urls, ya luego simplemente fue empezar con el tema de la generación de recomendaciones de la pagina (recomendaciones alimenticias).
+¿Qué vas a hacer esta semana? 
+voy a revisar cumplimiento de requisitos ya que al no poder conectar a la IA, parece que no podré presentarla en el proyecto, por ende trataré de cubrir lo más que pueda.
+¿Hay algún obstáculo en el camino? 
+Por ahora el obstáculo que hay es la poca experiencia que tengo esto y sobre todo enseñanza, ya que nunca jamás había hecho algo de este estilo, y tampoco me han enseñado nunca de esto.
+
+## Camilo
+## Valeria
+
+# Semana 8:
+## Isabela
+¿Qué hice la semana pasada? 
+cubrí la mayor cantidad de requisitos que pude, y finalmente hice los commits al repositorio.
+¿Qué vas a hacer esta semana? 
+Voy a revisar la entrega 2 y terminar el diagrama de componentes para que Valeria pueda terminar su diagrama con el mío. Hacer retrospectiva, y actualizar las el estado de las tareas según como quedó nuestra entrega.
+¿Hay algún obstáculo en el camino? Ahora el tiempo es mi mayor problema.
+
+## Camilo
+## Valeria
+
+
 
 
