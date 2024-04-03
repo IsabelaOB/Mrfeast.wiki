@@ -1,0 +1,1 @@
+MrFeast is a web application that adjusts to your dietary needs, whether allergies, illnesses, age, tastes, etc. MrFeast helps you eat healthy, but above all tasty. You just have to fill out a form and describe different occasions in which only MrFeast can help you, whether it's events, visits from friends or family or even learning to cook new things!
