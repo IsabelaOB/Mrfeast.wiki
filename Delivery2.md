@@ -13,4 +13,4 @@ The README file is already in the main branch.
  You can find it in Weekly file.
 - Sprint retrospective: 
 https://www.canva.com/design/DAFxYYgTOzE/uIpgDYEL4bZJTCI0VtQ-tA/view?utm_content=DAFxYYgTOzE&utm_campaign=designshare&utm_medium=link&utm_source=editor
-- 
+- Requirements with updated status, tasks, and responsible individuals: Review backlog
