@@ -77,6 +77,12 @@ Por ahora el único obstáculo es el tiempo.
 
 ## Camilo
 ## Valeria
+¿Qué hice la semana pasada? 
+Trabaje la estructura de algunos diagramas para la parte de diseño de la página
+¿Qué vas a hacer esta semana? 
+Esta semana tratare de trabajar más el código.
+¿Hay algún obstáculo en el camino? 
+la clase fue corta y no tengo suficiente información para adelantar muchos diagramas. No hay mucho más que pueda agregar al código en cuanto a la implementación de la IA.
 
 # Semana 5:
 ## Isabela
@@ -89,6 +95,13 @@ El único obstáculo es que aun no entiendo como conectar la IA.
 
 ## Camilo
 ## Valeria
+¿Qué hice la semana pasada? 
+Obtuve conocimientos sobre como seguir trabajando en Django para aplicarlos al proyecto
+¿Qué vas a hacer esta semana? 
+Aplicar los nuevos conocimientos en Django para mejorar lo que tenemos.
+¿Hay algún obstáculo en el camino? 
+Tuve problemas mientras realizaba el taller instructivo.
+
 
 # Semana 6:
 ## Isabela
@@ -101,6 +114,12 @@ El tiempo y aún la conexión de la IA
 
 ## Camilo
 ## Valeria
+¿Qué hice la semana pasada? 
+Trabaje sobre el conocimiento que tenía en intenté buscar más información para seguir con las implementaciones.
+¿Qué vas a hacer esta semana? 
+Instruirme sobre la implementación de la IA
+¿Hay algún obstáculo en el camino? 
+Sigue siendo poco claro como proceder, al no tener implementada la API de IA.
 
 # Semana 7: 
 ## Isabela 
@@ -113,6 +132,12 @@ Por ahora el obstáculo que hay es la poca experiencia que tengo esto y sobre to
 
 ## Camilo
 ## Valeria
+¿Qué hice la semana pasada? 
+Volví a trabajar en los diagramas y con ayuda del profesor pude corregir algunos errores.
+¿Qué vas a hacer esta semana? 
+Terminar la par de de diagramas y corregir todos los errores encontrados.
+¿Hay algún obstáculo en el camino? 
+Varios problemas a la hora de diagramar. Tuve que hacerlos múltiples veces.
 
 # Semana 8:
 ## Isabela
@@ -124,6 +149,13 @@ Voy a revisar la entrega 2 y terminar el diagrama de componentes para que Valeri
 
 ## Camilo
 ## Valeria
+¿Qué hice la semana pasada? 
+Trabaje en los detalles finales para la Entrega 2
+¿Qué vas a hacer esta semana? 
+Tartar de seguir avanzando en el código.
+¿Hay algún obstáculo en el camino? 
+El tiempo.
+
 
 
 
