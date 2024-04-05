@@ -76,6 +76,13 @@ Está semana me dedicaré a pensar en la estructura próxima que quiero que teng
 Por ahora el único obstáculo es el tiempo.
 
 ## Camilo
+¿Qué hice la semana pasada? 
+Conversar con mi equipo y ver qué le podría cambiar a lo construido hasta ahora.
+¿Qué vas a hacer esta semana? 
+Estudiar sobre tema de la IA a implementar
+¿Hay algún obstáculo en el camino? 
+La poca experiencia que tengo en el tema
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 Trabaje la estructura de algunos diagramas para la parte de diseño de la página
@@ -94,6 +101,13 @@ Está semana me dedicaré a tratar de ejecutarlo.
 El único obstáculo es que aun no entiendo como conectar la IA.
 
 ## Camilo
+¿Qué hice la semana pasada? 
+Ver vídeos sobre el tema de las RAGS.
+¿Qué vas a hacer esta semana? 
+Desarrollar el taller propuesto por la clase y ver qué puedo aprender.
+¿Hay algún obstáculo en el camino? 
+El tiempo en general ha sido un poco corto para las cosas que he tenido que hacer.
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 Obtuve conocimientos sobre como seguir trabajando en Django para aplicarlos al proyecto
@@ -113,6 +127,13 @@ Esta semana solo podré dedicarme a temas de front, (ahora mismo estoy en eso).
 El tiempo y aún la conexión de la IA
 
 ## Camilo
+¿Qué hice la semana pasada? 
+Ver vídeos sobre el tema de las RAGS.
+¿Qué vas a hacer esta semana? 
+Ver cómo puedo implementar estas cosas a nuestro proyecto
+¿Hay algún obstáculo en el camino? 
+El manejo de la API de OpenAI no me es claro.
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 Trabaje sobre el conocimiento que tenía en intenté buscar más información para seguir con las implementaciones.
@@ -131,6 +152,13 @@ voy a revisar cumplimiento de requisitos ya que al no poder conectar a la IA, pa
 Por ahora el obstáculo que hay es la poca experiencia que tengo esto y sobre todo enseñanza, ya que nunca jamás había hecho algo de este estilo, y tampoco me han enseñado nunca de esto.
 
 ## Camilo
+¿Qué hice la semana pasada? 
+Trabajar en temas del diseño y estructura de la página.
+¿Qué vas a hacer esta semana? 
+Continuar con el estudio de cómo implementar la IA
+¿Hay algún obstáculo en el camino? 
+En general es un mundo nuevo para mí, por lo que el inicio es algo complejo.
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 Volví a trabajar en los diagramas y con ayuda del profesor pude corregir algunos errores.
@@ -148,6 +176,13 @@ Voy a revisar la entrega 2 y terminar el diagrama de componentes para que Valeri
 ¿Hay algún obstáculo en el camino? Ahora el tiempo es mi mayor problema.
 
 ## Camilo
+¿Qué hice la semana pasada? 
+Conversar con el equipo sobre las cosas pendientes.
+¿Qué vas a hacer esta semana? 
+Trabajar en temas de la segunda entrega.
+¿Hay algún obstáculo en el camino? 
+Nuevamente, el tiempo juega en contra. ¿Qué le vamos a hacer?
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 Trabaje en los detalles finales para la Entrega 2
