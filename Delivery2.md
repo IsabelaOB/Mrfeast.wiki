@@ -4,6 +4,7 @@
 ### 1.2. Component Diagram  
 https://ibb.co/2MHpMCC
 ### 1.3. Data Model 
+https://drive.google.com/file/d/1WBYjOEkt2CTxnznOOy1FFIbOEv2eIyPP/view?usp=drive_link
 # 2. Mockups 
 https://app.moqups.com/EY9G2gFyD1ngsFLbepNyyOhsKxy8BRuA/view/page/ad64222d5
 # 3. Repository 
