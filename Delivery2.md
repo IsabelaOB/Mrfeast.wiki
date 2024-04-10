@@ -5,6 +5,7 @@
 https://ibb.co/2MHpMCC
 ### 1.3. Data Model 
 # 2. Mockups 
+https://app.moqups.com/EY9G2gFyD1ngsFLbepNyyOhsKxy8BRuA/view/page/ad64222d5
 # 3. Repository 
 The commits are already found with their respective description/comments, it does not contain a .txt file since it does not require any type of library at the moment.
 The README file is already in the main branch.
