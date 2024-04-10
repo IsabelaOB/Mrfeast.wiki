@@ -10,6 +10,7 @@ https://app.moqups.com/EY9G2gFyD1ngsFLbepNyyOhsKxy8BRuA/view/page/ad64222d5
 The commits are already found with their respective description/comments, it does not contain a .txt file since it does not require any type of library at the moment.
 The README file is already in the main branch.
 # 4. Video
+https://youtu.be/siK2EL-X9eM
 # 5.  Project management  
 - Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?):You can find it in Weekly file.
 - Sprint retrospective: 
