@@ -18,8 +18,8 @@ Each commit includes descriptive and clear comments.
 # 5.Project Management
 ## 5.1. Backlog
 ## 5.2. Weekly Meetings
-
-**Follow-up activities with project managers should be participated in and recorded:**
+1. **We had a virtual meeting with the product owner to resolve questions and concerns.**
+1. **Follow-up activities with project managers should be participated in and recorded:**
 1. Summary
 Meeting title	Mr Feast (Retrospectiva)
 Attended participants	4
