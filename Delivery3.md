@@ -18,6 +18,48 @@ Each commit includes descriptive and clear comments.
 # 5.Project Management
 ## 5.1. Backlog
 ## 5.2. Weekly Meetings
+
+**Follow-up activities with project managers should be participated in and recorded:**
+1. Summary
+Meeting title	Mr Feast (Retrospectiva)
+Attended participants	4
+Start time	4/10/24, 7:59:41 PM
+End time	4/10/24, 8:15:59 PM
+Meeting duration	16m 18s
+Average attendance time	13m 33s
+
+2. Participants
+Name	First Join	Last Leave	In-Meeting Duration	Email	Participant ID (UPN)	Role
+Juan Manuel Muñoz Arias	4/10/24, 7:59:42 PM	4/10/24, 8:15:56 PM	16m 14s	jmmunoza@eafit.edu.co	jmmunoza@eafit.edu.co	Organizer
+Camilo Ortegon Saugster	4/10/24, 8:01:32 PM	4/10/24, 8:15:59 PM	14m 27s	cortegons@eafit.edu.co	cortegons@eafit.edu.co	Presenter
+Miguel Angel Zapata Jimenez	4/10/24, 8:02:17 PM	4/10/24, 8:15:56 PM	13m 38s	mazapataj@eafit.edu.co	mazapataj@eafit.edu.co	Presenter
+Isabela Osorio Botero	4/10/24, 8:06:03 PM	4/10/24, 8:15:56 PM	9m 52s	iosoriob@eafit.edu.co	iosoriob@eafit.edu.co	Presenter
+
+3. In-Meeting Activities
+Name	Join Time	Leave Time	Duration	Email	Role
+Juan Manuel Muñoz Arias	4/10/24, 7:59:42 PM	4/10/24, 8:15:56 PM	16m 14s	jmmunoza@eafit.edu.co	Organizer
+Camilo Ortegon Saugster	4/10/24, 8:01:32 PM	4/10/24, 8:15:59 PM	14m 27s	cortegons@eafit.edu.co	Presenter
+Miguel Angel Zapata Jimenez	4/10/24, 8:02:17 PM	4/10/24, 8:15:56 PM	13m 38s	mazapataj@eafit.edu.co	Presenter
+Isabela Osorio Botero	4/10/24, 8:06:03 PM	4/10/24, 8:15:56 PM	9m 52s	iosoriob@eafit.edu.co	Presenter
+
+**Second meeting:**
+1. Summary
+Meeting title	MrFeast
+Attended participants	4
+Start time	2/28/24, 6:59:49 PM
+End time	2/28/24, 8:27:53 PM
+Meeting duration	1h 28m 3s
+Average attendance time	1h 27m 36s
+
+2. Participants
+Name	First Join	Last Leave	In-Meeting Duration	Email	Participant ID (UPN)	Role
+Juan Manuel Muñoz Arias	2/28/24, 6:59:51 PM	2/28/24, 8:27:50 PM	1h 27m 58s	jmmunoza@eafit.edu.co	jmmunoza@eafit.edu.co	Organizer
+Camilo Ortegon Saugster	2/28/24, 7:00:14 PM	2/28/24, 8:27:50 PM	1h 27m 35s	cortegons@eafit.edu.co	cortegons@eafit.edu.co	Presenter
+Miguel Angel Zapata Jimenez	2/28/24, 7:00:17 PM	2/28/24, 8:27:53 PM	1h 27m 35s	mazapataj@eafit.edu.co	mazapataj@eafit.edu.co	Presenter
+Valeria Corrales Hoyos	2/28/24, 7:00:30 PM	2/28/24, 8:27:48 PM	1h 27m 18s	vcorrales1@eafit.edu.co	vcorrales1@eafit.edu.co	Presenter
+Isabela Osorio Botero 2/28/24, 7:00:29 PM 2/28/24, 8:27:50 PM 1h 27m 20s    iosoriobotero.edu.com   iosoriobotero.edu.com Presenter
+
+
 ## 5.3. Retrospective
 # 6. Sprint Review
 
