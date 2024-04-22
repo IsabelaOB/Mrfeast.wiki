@@ -18,7 +18,10 @@ Each commit includes descriptive and clear comments.
 # 5.Project Management
 ## 5.1. Backlog
 ## 5.2. Weekly Meetings
+**That's in the weekly module**
 **We had a virtual meeting with the product owner to resolve questions and concerns.**
+
+***
 
 **Follow-up activities with project managers should be participated in and recorded:**
 1. Summary
@@ -43,6 +46,8 @@ Camilo Ortegon Saugster	4/10/24, 8:01:32 PM	4/10/24, 8:15:59 PM	14m 27s	cortegon
 Miguel Angel Zapata Jimenez	4/10/24, 8:02:17 PM	4/10/24, 8:15:56 PM	13m 38s	mazapataj@eafit.edu.co	Presenter
 Isabela Osorio Botero	4/10/24, 8:06:03 PM	4/10/24, 8:15:56 PM	9m 52s	iosoriob@eafit.edu.co	Presenter
 
+***
+
 **Second meeting:**
 1. Summary
 Meeting title	MrFeast
@@ -62,5 +67,6 @@ Isabela Osorio Botero 2/28/24, 7:00:29 PM 2/28/24, 8:27:50 PM 1h 27m 20s    ioso
 
 
 ## 5.3. Retrospective
+https://www.canva.com/design/DAFxYYgTOzE/uIpgDYEL4bZJTCI0VtQ-tA/view?utm_content=DAFxYYgTOzE&utm_campaign=designshare&utm_medium=link&utm_source=editor
 # 6. Sprint Review
 
