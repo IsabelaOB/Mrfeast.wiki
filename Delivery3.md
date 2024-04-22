@@ -24,6 +24,7 @@ Each commit includes descriptive and clear comments.
 ***
 
 **Follow-up activities with project managers should be participated in and recorded:**
+* **First meeting:**
 1. Summary
 Meeting title	Mr Feast (Retrospectiva)
 Attended participants	4
@@ -48,7 +49,7 @@ Isabela Osorio Botero	4/10/24, 8:06:03 PM	4/10/24, 8:15:56 PM	9m 52s	iosoriob@ea
 
 ***
 
-**Second meeting:**
+* **Second meeting:**
 1. Summary
 Meeting title	MrFeast
 Attended participants	4
