@@ -17,6 +17,7 @@ Each commit includes descriptive and clear comments.
 # 4.Video
 # 5.Project Management
 ## 5.1. Backlog
+In projects.
 ## 5.2. Weekly Meetings
 * **That's in the weekly module**
 * **We had a virtual meeting with the product owner to resolve questions and concerns.**
