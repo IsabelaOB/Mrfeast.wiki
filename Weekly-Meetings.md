@@ -191,7 +191,55 @@ Tartar de seguir avanzando en el código.
 ¿Hay algún obstáculo en el camino? 
 El tiempo.
 
-
-
-
-
+# Semana 9:
+## Isabela
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino? 
+## Camilo
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino? 
+## Valeria
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+# Semana 10:
+## Isabela
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino? 
+## Camilo
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+## Valeria
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+# Semana 11:
+## Isabela 
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+## Camilo
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+## Valeria
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+# Semana 12:
+## Isabela 
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+## Camilo
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+## Valeria
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
