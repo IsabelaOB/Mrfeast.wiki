@@ -196,23 +196,34 @@ El tiempo.
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
 ¿Hay algún obstáculo en el camino? 
+
 ## Camilo
-¿Qué hice la semana pasada? 
+¿Qué hice la semana pasada?
+Estudiar sobre la implementación de la IA de Gemini, ya que el profesor nos la recomendó
 ¿Qué vas a hacer esta semana? 
+Continuar mirando sobre la API para implementarla
 ¿Hay algún obstáculo en el camino? 
+Por ahora ninguno, todo va bien.
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
 ¿Hay algún obstáculo en el camino?
+
 # Semana 10:
 ## Isabela
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
 ¿Hay algún obstáculo en el camino? 
+
 ## Camilo
 ¿Qué hice la semana pasada? 
+Conversar con mi equipo y continuar estudiando la IA
 ¿Qué vas a hacer esta semana? 
+Mirar ejemplos existentes de qué se puede hacer con la IA
 ¿Hay algún obstáculo en el camino?
+Nuevamente tengo algunas cosas que hacer esta semana, por lo que se dificulta
+
 ## Valeria
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
@@ -224,8 +235,11 @@ El tiempo.
 ¿Hay algún obstáculo en el camino?
 ## Camilo
 ¿Qué hice la semana pasada? 
+Luego de mirar unos ejemplos, quedé con mi equipo de ser yo quien implemente la IA.
 ¿Qué vas a hacer esta semana? 
+Empezar con la implementación de la IA y conversar con el equipo.
 ¿Hay algún obstáculo en el camino?
+Hay que modificar algunas cosas de la app, por lo que hay más trabajo qué hacer.
 ## Valeria
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
@@ -237,8 +251,11 @@ El tiempo.
 ¿Hay algún obstáculo en el camino?
 ## Camilo
 ¿Qué hice la semana pasada? 
+Finalmente la app puede generar texto a través de un prompt, aún así hay que refinarle algunas cosas.
 ¿Qué vas a hacer esta semana? 
+Continuar refinando el tema de la IA.
 ¿Hay algún obstáculo en el camino?
+Tuve un problema con la base de datos, la verdad no entiendo cómo solucionar el problema
 ## Valeria
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
