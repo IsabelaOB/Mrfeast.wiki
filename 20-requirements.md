@@ -18,7 +18,7 @@ FR09: The system shall be able to generate a daily menu by def.
 
 FR10: The system should be able to show the nutritional values for the menu.
 
-FR11: The system shall be able redirect the user upon selecting a specific title or link.
+FR11: The system must have an artificial intelligence algorithm.
 
 FR12: The web app should be able to display a menu along with its respective ingredients.
 
