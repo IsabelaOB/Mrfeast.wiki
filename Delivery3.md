@@ -73,4 +73,4 @@ Isabela Osorio Botero 2/28/24, 7:00:29 PM 2/28/24, 8:27:50 PM 1h 27m 20s    ioso
 ## 5.3. Retrospective
 https://www.canva.com/design/DAFxYYgTOzE/uIpgDYEL4bZJTCI0VtQ-tA/view?utm_content=DAFxYYgTOzE&utm_campaign=designshare&utm_medium=link&utm_source=editor
 # 6. Sprint Review
-
+[1. Pitch from a single team member. 2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
