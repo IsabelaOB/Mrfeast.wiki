@@ -260,3 +260,19 @@ Tuve un problema con la base de datos, la verdad no entiendo cómo solucionar el
 ¿Qué hice la semana pasada? 
 ¿Qué vas a hacer esta semana? 
 ¿Hay algún obstáculo en el camino?
+# Semana 13:
+## Isabela 
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
+## Camilo
+¿Qué hice la semana pasada? 
+No estuve trabajando mucho en el proyecto esta semana, así que no precisamente mucho. Tuve otras entregas pendientes con otras clases.
+¿Qué vas a hacer esta semana? 
+Esta semana la idea sería mirar si podría reunirme con el profe para ver el problema de la DB.
+¿Hay algún obstáculo en el camino?
+No entiendo demasiado la naturaleza del problema.
+## Valeria
+¿Qué hice la semana pasada? 
+¿Qué vas a hacer esta semana? 
+¿Hay algún obstáculo en el camino?
