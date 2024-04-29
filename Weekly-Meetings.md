@@ -210,8 +210,11 @@ Por ahora ninguno, todo va bien.
 
 ## Valeria
 ### ¿Qué hice la semana pasada? 
+No mucho, puesto que llegábamos de una semana de receso. Revisé que el programa que llevábamos estuviese funcionando.
 ### ¿Qué vas a hacer esta semana? 
+Instruirme más en el tema de la inteligencia artificial, ya que lo debemos implementar para la siguiente entrega.
 ### ¿Hay algún obstáculo en el camino?
+Tengo un compromiso con un evento de la universidad para la siguiente semana, va a ser difícil adelantar mucho hasta entonces.
 
 # Semana 10:
 ## Isabela
@@ -229,8 +232,12 @@ Nuevamente tengo algunas cosas que hacer esta semana, por lo que se dificulta
 
 ## Valeria
 ### ¿Qué hice la semana pasada? 
+Recibimos feedback de nuestra entrega pasada. Trabajé en mejorar y actualizar la información de los diagramas.
 ### ¿Qué vas a hacer esta semana? 
+Instruirme más en el tema de la inteligencia artificial.
 ### ¿Hay algún obstáculo en el camino?
+Tengo compromisos acumulados a parte de este proyecto.
+
 
 # Semana 11:
 ## Isabela 
@@ -248,10 +255,16 @@ Luego de mirar unos ejemplos, quedé con mi equipo de ser yo quien implemente la
 Empezar con la implementación de la IA y conversar con el equipo.
 ### ¿Hay algún obstáculo en el camino?
 Hay que modificar algunas cosas de la app, por lo que hay más trabajo qué hacer.
+
 ## Valeria
 ### ¿Qué hice la semana pasada? 
+Realizamos el taller 3 durante la clase lo que me permitió ir explorando la parte de inteligencia artificial.
 ### ¿Qué vas a hacer esta semana? 
+Instruirme más en el tema de la inteligencia artificial y buscar otras alternativas debido a que la API de OpenAI resultó no funcionar.
 ### ¿Hay algún obstáculo en el camino?
+Tengo compromisos acumulados a parte de este proyecto.
+
+
 # Semana 12:
 ## Isabela 
 ### ¿Qué hice la semana pasada? 
@@ -270,6 +283,8 @@ Tuve un problema con la base de datos, la verdad no entiendo cómo solucionar el
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
 ### ¿Hay algún obstáculo en el camino?
+
+
 # Semana 13:
 ## Isabela 
 ### ¿Qué hice la semana pasada? 
