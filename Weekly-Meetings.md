@@ -231,11 +231,16 @@ Nuevamente tengo algunas cosas que hacer esta semana, por lo que se dificulta
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
 ### ¿Hay algún obstáculo en el camino?
+
 # Semana 11:
 ## Isabela 
 ### ¿Qué hice la semana pasada? 
+Conversar con mi equipo y continuar estudiando la IA
 ### ¿Qué vas a hacer esta semana? 
+conversar con el equipo de la IA
 ### ¿Hay algún obstáculo en el camino?
+Están fallando algunas cosas
+
 ## Camilo
 ### ¿Qué hice la semana pasada? 
 Luego de mirar unos ejemplos, quedé con mi equipo de ser yo quien implemente la IA.
@@ -250,7 +255,9 @@ Hay que modificar algunas cosas de la app, por lo que hay más trabajo qué hace
 # Semana 12:
 ## Isabela 
 ### ¿Qué hice la semana pasada? 
+revisamos ejemplos de ia 
 ### ¿Qué vas a hacer esta semana? 
+hablar con camilo sobre como se implementará
 ### ¿Hay algún obstáculo en el camino?
 ## Camilo
 ### ¿Qué hice la semana pasada? 
@@ -266,8 +273,11 @@ Tuve un problema con la base de datos, la verdad no entiendo cómo solucionar el
 # Semana 13:
 ## Isabela 
 ### ¿Qué hice la semana pasada? 
+revisé el tema de lo que habria que cambiar en los diagramas y al parecer en las primeras entregas que yo hice en cuanto a codigo hubo problema con el tema de registro ya que estaba dentro de una app , que interfería con la creación de menus
 ### ¿Qué vas a hacer esta semana? 
+desarrollar los diagramas y hablar con valeria acerca de ese problema
 ### ¿Hay algún obstáculo en el camino?
+no se como acomodar los requisitos en los diagramas para esta entrega y que tengo el pc dañado entonces me atrasa un poco
 ## Camilo
 ### ¿Qué hice la semana pasada? 
 No estuve trabajando mucho en el proyecto esta semana, así que no precisamente mucho. Tuve otras entregas pendientes con otras clases.
