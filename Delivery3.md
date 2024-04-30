@@ -17,6 +17,7 @@ https://www.canva.com/design/DAGCDeL-mTI/-ddG5jI0mc3rSKsiX5WQ6w/view?utm_content
 # 3.Repository 
 Each commit includes descriptive and clear comments.
 # 4.Video
+[Video](https://youtu.be/c2B9ick6sNQ?si=ZtzppjEb41b7YU2W)
 # 5.Project Management
 ## 5.1. Backlog
 In projects.
