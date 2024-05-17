@@ -6,3 +6,5 @@ https://www.canva.com/design/DAGFgxeZEgQ/e91I0mJp_2LlClsddfQdqQ/view?utm_content
 ## 3.1. Deployment View
 ## 3.2. Implementation View 
 ## 3.3.Data Model
+# 4. Usability analysis
+https://ibb.co/bFyJckk
