@@ -1,5 +1,5 @@
 # 1. Project requirements
-_### ya está hecho, me falta subirlo._
+### ya está hecho, me falta subirlo.
 # 2. Infographic
 https://www.canva.com/design/DAGFgxeZEgQ/e91I0mJp_2LlClsddfQdqQ/view?utm_content=DAGFgxeZEgQ&utm_campaign=designshare&utm_medium=link&utm_source=editor
 # 3. System design
@@ -9,7 +9,7 @@ https://www.canva.com/design/DAGFgxeZEgQ/e91I0mJp_2LlClsddfQdqQ/view?utm_content
 # 4. Usability analysis
 https://ibb.co/bFyJckk
 # 5. Future work
-We actually think of many functionalities and that is why we will mention them all.
+_### We actually think of many functionalities and that is why we will mention them all._
 ## Proposed Future Features for NutriMenu
 ### 1. Integration with Health Devices:
 
