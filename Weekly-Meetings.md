@@ -304,3 +304,62 @@ No entiendo demasiado la naturaleza del problema.
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
 ### ¿Hay algún obstáculo en el camino?
+
+
+# Semana 14
+## Isabela
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Camilo
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Valeria
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+
+
+# Semana 15
+## Isabela
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Camilo
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Valeria
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+
+# Semana 16
+## Isabela
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Camilo
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Valeria
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+
+
+# Semana 17
+## Isabela
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Camilo
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
+## Valeria
+### ¿Qué hice la semana pasada? 
+### ¿Qué vas a hacer esta semana? 
+### ¿Hay algún obstáculo en el camino?
