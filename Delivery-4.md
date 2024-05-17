@@ -73,3 +73,9 @@ Benefit: Allow users to automatically order the ingredients needed for their wee
 
 # 6. Repository
 En el README SE ENCUENTRA TODO.
+# 7. Video
+# 8. Project Management
+## 8.1. Backlog
+## 8.1. Backlog
+## 8.3. Retrospective
+# 9. Sprint Review
