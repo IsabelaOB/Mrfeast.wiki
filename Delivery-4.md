@@ -10,7 +10,7 @@ https://www.canva.com/design/DAGFgxeZEgQ/e91I0mJp_2LlClsddfQdqQ/view?utm_content
 https://ibb.co/bFyJckk
 # 5. Future work
 ### _We actually think of many functionalities and that is why we will mention them all._
-## Proposed Future Features for NutriMenu
+## Proposed Future Features for MrFeast
 ### 1. Integration with Health Devices:
 
 Description: Synchronization with wearable devices and health applications (smartwatches, activity tracking apps).
