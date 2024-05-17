@@ -85,4 +85,5 @@ En el README SE ENCUENTRA TODO.
 It is located in the organized projects section, with the respective managers, tasks and status.
 ## 8.2. Weekly Meetings
 ## 8.3. Retrospective
+https://www.canva.com/design/DAFxYYgTOzE/uIpgDYEL4bZJTCI0VtQ-tA/view?utm_content=DAFxYYgTOzE&utm_campaign=designshare&utm_medium=link&utm_source=editor
 # 9. Sprint Review
