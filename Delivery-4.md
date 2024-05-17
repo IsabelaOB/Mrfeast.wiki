@@ -1,5 +1,5 @@
 # 1. Project requirements
-ya está hecho, me falta subirlo.
+_### ya está hecho, me falta subirlo._
 # 2. Infographic
 https://www.canva.com/design/DAGFgxeZEgQ/e91I0mJp_2LlClsddfQdqQ/view?utm_content=DAGFgxeZEgQ&utm_campaign=designshare&utm_medium=link&utm_source=editor
 # 3. System design
