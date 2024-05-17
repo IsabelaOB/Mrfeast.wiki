@@ -82,6 +82,7 @@ En el README SE ENCUENTRA TODO.
 # 7. Video
 # 8. Project Management
 ## 8.1. Backlog
-## 8.1. Backlog
+It is located in the organized projects section, with the respective managers, tasks and status.
+## 8.2. Weekly Meetings
 ## 8.3. Retrospective
 # 9. Sprint Review
