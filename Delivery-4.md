@@ -7,8 +7,11 @@ https://ibb.co/Prc22hy
 https://www.canva.com/design/DAGFgxeZEgQ/e91I0mJp_2LlClsddfQdqQ/view?utm_content=DAGFgxeZEgQ&utm_campaign=designshare&utm_medium=link&utm_source=editor
 # 3. System design
 ## 3.1. Deployment View
+[Make a Deployment Diagram illustrating how the different elements of the system (physical product, software, hardware, networks) are integrated to provide the required functionality. The diagram should show the selected architecture. Include the technologies to be used, including names and, if applicable, versions of those technologies. This diagram must be made in a CASE tool and respect the rules of the graphical notation of UML.] 
 ## 3.2. Implementation View 
+[Make a Component Diagram representing the software modules and their dependency relationships. The diagram must represent all functional requirements. This diagram must be made in a CASE tool and respect the rules of the graphical notation of UML.] 
 ## 3.3.Data Model
+[Present the Data Model of your product. A data model shows the logical structure of the data, including the relationships between them, how they are stored and how they are accessed. All this corresponds to the management of information in a permanent way (persistence). It is suggested to make a standardized relational model.].
 # 4. Usability analysis
 https://ibb.co/bFyJckk
 # 5. Future work
