@@ -70,3 +70,6 @@ Benefit: Allow users to automatically order the ingredients needed for their wee
 ### 15. Periodic Nutritional Evaluations:
 - Description: Periodic nutritional evaluations based on user data.
 - Benefit: Adjust menus to ensure they stay aligned with the user's health goals.
+
+# 6. Repository
+En el README SE ENCUENTRA TODO.
