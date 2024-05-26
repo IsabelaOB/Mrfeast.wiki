@@ -197,8 +197,11 @@ El tiempo.
 # Semana 9:
 ## Isabela
 ### ¿Qué hice la semana pasada? 
+Esa semana realmente nos centramos en ver que fue lo que hubiéramos podido mejorar en la entrega
 ### ¿Qué vas a hacer esta semana? 
+Hablar de que manera se pueden solucionar esas cosas que pensamos que se hicieron mal
 ### ¿Hay algún obstáculo en el camino? 
+no por ahora
 
 ## Camilo
 ### ¿Qué hice la semana pasada?
@@ -219,8 +222,11 @@ Tengo un compromiso con un evento de la universidad para la siguiente semana, va
 # Semana 10:
 ## Isabela
 ### ¿Qué hice la semana pasada? 
+No mucho realmente esta semana se conversó un poco de la IA
 ### ¿Qué vas a hacer esta semana? 
+Aprender un poco más de esta ya que en la segunda entrega no pude implementarla ya por temas de complicaciones en mi pc
 ### ¿Hay algún obstáculo en el camino? 
+No me funciona del todo bien el pc 
 
 ## Camilo
 ### ¿Qué hice la semana pasada? 
@@ -232,7 +238,7 @@ Nuevamente tengo algunas cosas que hacer esta semana, por lo que se dificulta
 
 ## Valeria
 ### ¿Qué hice la semana pasada? 
-Recibimos feedback de nuestra entrega pasada. Trabajé en mejorar y actualizar la información de los diagramas.
+Recibimos feedback de nuestra entrega pasada.
 ### ¿Qué vas a hacer esta semana? 
 Instruirme más en el tema de la inteligencia artificial.
 ### ¿Hay algún obstáculo en el camino?
@@ -309,8 +315,11 @@ No entiendo demasiado la naturaleza del problema.
 # Semana 14
 ## Isabela
 ### ¿Qué hice la semana pasada? 
+Realmente esta semana me centré mas en temas de parciales que son importantes
 ### ¿Qué vas a hacer esta semana? 
+Esta semana se presentan por ende verdaderamente no podré hacer mucho más que empezar a avanzar con la primera parte
 ### ¿Hay algún obstáculo en el camino?
+No realmente
 ## Camilo
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
@@ -324,8 +333,11 @@ No entiendo demasiado la naturaleza del problema.
 # Semana 15
 ## Isabela
 ### ¿Qué hice la semana pasada? 
+empecé a acomodar los requisitos del backlog 
 ### ¿Qué vas a hacer esta semana? 
+empezamos a hablar sobre cuales eran los requisitos a priorizar 
 ### ¿Hay algún obstáculo en el camino?
+no realmente, solo el hecho de que la dirección del proyecto demasiado por ende algunas cosas cambiaron y se dejaron de lado
 ## Camilo
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
@@ -338,8 +350,11 @@ No entiendo demasiado la naturaleza del problema.
 # Semana 16
 ## Isabela
 ### ¿Qué hice la semana pasada? 
+Luego de lo del front empecé a desarrollar todo lo relacionado a este delivery 4, solo me quedó faltando poner los diagramas pero quedé con valeria de poner los de antes porque realmente son los mismos para esta entrega, a diferencia de las dos anteriores que si eran mas detalladas y las cambiamos pero coomo ya es MVP pues realmente lo dejamos igual
 ### ¿Qué vas a hacer esta semana? 
+Hablar con el potential user para hacer la parte del video que nos de feedback para cuando esté el proyecto terminado
 ### ¿Hay algún obstáculo en el camino?
+no muchos realmente, tal vez encontrar para que prueben el programa y poder agregar estas cosas
 ## Camilo
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
@@ -353,8 +368,11 @@ No entiendo demasiado la naturaleza del problema.
 # Semana 17
 ## Isabela
 ### ¿Qué hice la semana pasada? 
-### ¿Qué vas a hacer esta semana? 
+terminé de hacer lo del potential user y se recibió el feedback
+### ¿Qué vas a hacer esta semana?
+Hacer los toques finales y ver si mis compañeros necesitan ayuda con lo que realizan 
 ### ¿Hay algún obstáculo en el camino?
+
 ## Camilo
 ### ¿Qué hice la semana pasada? 
 ### ¿Qué vas a hacer esta semana? 
