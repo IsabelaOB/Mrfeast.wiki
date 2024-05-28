@@ -80,6 +80,7 @@ Benefit: Allow users to automatically order the ingredients needed for their wee
 # 6. Repository
 En el README SE ENCUENTRA TODO.
 # 7. Video
+[Video](https://youtu.be/M2OfyqQYO68?si=a2-pNxtIoGkhToGQ)
 # 8. Project Management
 ## 8.1. Backlog
 It is located in the organized projects section, with the respective managers, tasks and status.
